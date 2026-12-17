@@ -17,11 +17,6 @@ Tao Feng*, <b>Fangxu Yu</b>*, Haozhen Zhang*, Zhongjie Dai, Liangqi Yuan, Zijie 
 arxiv, 2026 <a href="https://arxiv.org/abs/2608.06867">[pdf] </a><br />
 </li>
 
-<li>Weak-to-Strong On-Policy Distillation<br />
-<b>Fangxu Yu</b>, Zinan Lin, Xiaodong Liu, Weijia Xu, Michael Xu, Tianyi Zhou, Jianfeng Gao<br />
-arxiv, 2026 <a href="https://arxiv.org/abs/2607.26246">[pdf] </a><br />
-</li>
-
 <li>Reinforcement Learning with Evolving Rubrics as Rewards for Audio Reasoning<br />
 <b>Fangxu Yu</b>, Tao Feng, Dehai Min, Zinan Lin, Weijia Xu, Michael Xu, Philip S. Yu, Ge Liu, Tianyi Zhou<br />
 arxiv, 2026 <a href="https://arxiv.org/abs/2608.02831">[pdf] </a><br />
@@ -41,6 +36,26 @@ arxiv, 2025 <a href="https://arxiv.org/abs/2502.21017">[pdf] </a><br />
 
 ## Conference
 <ul>
+
+<li>Weak-to-Strong On-Policy Distillation<br />
+<b>Fangxu Yu</b>, Zinan Lin, Xiaodong Liu, Weijia Xu, Michael Xu, Tianyi Zhou, Jianfeng Gao<br />
+ICLR, 2027 <a href="https://arxiv.org/abs/2607.26246">[pdf] </a><br />
+</li>
+
+<li>ExpHarness: Model-Agnostic Experience Learning through a Trainable Harness<br />
+Tao Feng, Chongrui Ye, <b>Fangxu Yu</b>, Tianyang Luo, Jingjun Xu, Xueqiang Xu, Haozhen Zhang, Zhigang Hua, Yan Xie, Shuang Yang, Ge Liu, Jiaxuan You<br />
+ICLR, 2027 <a href="https://arxiv.org/abs/2605.30712">[pdf] </a><br />
+</li>
+
+<li>ElasticMem: Latent Memory as a Learnable Resource for LLM Agents<br />
+Tao Feng, Chongrui Ye, <b>Fangxu Yu</b>, Tianyang Luo, Jingjun Xu, Xueqiang Xu, Haozhen Zhang, Weizhi Zhang, Zijie Lei, Jiaxuan You<br />
+ICLR, 2027 <a href="https://arxiv.org/abs/2605.30690">[pdf] </a><br />
+</li>
+
+<li>LMTC: Quantizing KV Caches for How Attention Reads Them in Omni-Modal LLMs<br />
+Haolin Yang, lingxiao zhao, Haojie Zhang, <b>Fangxu Yu</b>, Yifan Lu, Xinlin Zhuang, Xiwei Liu, Imran Razzak, Muhammad Haris Khan<br />
+ICLR, 2027 <a href="https://arxiv.org/abs/2605.30712">[pdf] </a><br />
+</li>
 
 <li>FlowBank: Query-Adaptive Agentic Workflows Optimization through Precompute-and-Reuse <br />
 Lingzhi Yuan, Chenghao Deng, <b>Fangxu Yu</b>, Souradip Chakraborty, Mohammad Rostami, Furong Huang<br />
