@@ -41,6 +41,8 @@ My recent research topics include:
 
 ## News
 
+**December 2026**: 4 papers are accepted to ICLR 2027! Our works include LLM Post-training (W2S-OPD), KV Cache Quantization (LMTC), Agent Harness (ExpHarness), and Agent Latent Memory (ElasticMem).
+
 **November 2026**: One paper is accepted to TMLR! We propose EmoRouter, a conformal modality routing framework that adaptively cascades through modalities for efficient and reliable multimodal emotion recognition.
 
 **July 2026**: One paper is accepted to TMLR! We propose TS-Reasoner, a new time series LLM for reasoning by aligning the Time Series Foundation Model with an LLM. In addition, we introduce a simple time series captioning approach for large-scale alignment data construction.
